@@ -1,0 +1,14 @@
+{
+  "tecnica": "gaussiano_color",
+  "tamano_filtro": [
+    5,
+    5
+  ],
+  "sigmaX": 1,
+  "numero_imagenes": 100,
+  "formato": "PNG en color",
+  "carpeta_originales": "dataset_manzanas/imagenes",
+  "carpeta_salida": "dataset_manzanas/preprocesadas_gaussiano_color",
+  "criterio": "Elección inicial basada en la exploración visual",
+  "validacion_pendiente": "Comparar con las originales en la segmentación"
+}
