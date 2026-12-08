@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Archivos de caché
+**/cache/
+**/__pycache__/
+**/.ipynb_checkpoints/
+# Caché del proyecto de visión por computador
+**/cache/
+**/cache_*/
+**/*_cache/
+**/cache_puntuaciones/
+**/cache_optuna/
+**/cache_clasificadores/
+**/cache_segmentacion/
+# Caché de segmentación
+cache_ampliacion/
