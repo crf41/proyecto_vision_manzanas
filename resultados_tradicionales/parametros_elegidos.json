@@ -1,0 +1,77 @@
+{
+    "global": {
+        "f1": 0.4495067107816693,
+        "parametros": {
+            "canal": "rojo",
+            "umbral": 186,
+            "invertir": false
+        }
+    },
+    "otsu": {
+        "f1": 0.13878441239634445,
+        "parametros": {
+            "canal": "rojo",
+            "invertir": false
+        }
+    },
+    "adaptativa_media": {
+        "f1": 0.21443011363734996,
+        "parametros": {
+            "canal": "gris",
+            "bloque": 59,
+            "constante": -20,
+            "invertir": false
+        }
+    },
+    "adaptativa_gaussiana": {
+        "f1": 0.21479016469466874,
+        "parametros": {
+            "canal": "saturacion",
+            "bloque": 99,
+            "constante": -20,
+            "invertir": false
+        }
+    },
+    "iterativa": {
+        "f1": 0.13840610798808342,
+        "parametros": {
+            "canal": "rojo",
+            "max_iteraciones": 100,
+            "tolerancia": 0.5,
+            "invertir": false
+        }
+    },
+    "multiotsu": {
+        "f1": 0.17004678689404093,
+        "parametros": {
+            "canal": "gris",
+            "clase": "clase_2"
+        }
+    },
+    "watershed": {
+        "f1": 0.10678015060858126,
+        "parametros": {
+            "kernel_size": 5,
+            "iteraciones": 4,
+            "umbral_distancia": 0.1
+        }
+    },
+    "crecimiento_regiones": {
+        "f1": 0.3933504287593046,
+        "parametros": {
+            "canal": "lab_a",
+            "umbral_color": 170,
+            "area_minima": 10,
+            "tolerancia": 20
+        }
+    },
+    "mean_shift": {
+        "f1": 0.13239019786555956,
+        "parametros": {
+            "canal": "gris",
+            "sp": 20,
+            "sr": 30,
+            "invertir": false
+        }
+    }
+}

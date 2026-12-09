@@ -1,0 +1,81 @@
+{
+    "preprocesamiento": "media_realce_color_formas",
+    "tecnica_elegida": "global",
+    "tecnicas": {
+        "global": {
+            "parametros": {
+                "canal": "rojo",
+                "umbral": 186,
+                "invertir": false
+            },
+            "f1_validacion": 0.4495067107816693
+        },
+        "otsu": {
+            "parametros": {
+                "canal": "rojo",
+                "invertir": false
+            },
+            "f1_validacion": 0.13878441239634445
+        },
+        "adaptativa_media": {
+            "parametros": {
+                "canal": "gris",
+                "bloque": 59,
+                "constante": -20,
+                "invertir": false
+            },
+            "f1_validacion": 0.21443011363734996
+        },
+        "adaptativa_gaussiana": {
+            "parametros": {
+                "canal": "saturacion",
+                "bloque": 99,
+                "constante": -20,
+                "invertir": false
+            },
+            "f1_validacion": 0.21479016469466874
+        },
+        "iterativa": {
+            "parametros": {
+                "canal": "rojo",
+                "max_iteraciones": 100,
+                "tolerancia": 0.5,
+                "invertir": false
+            },
+            "f1_validacion": 0.13840610798808342
+        },
+        "multiotsu": {
+            "parametros": {
+                "canal": "gris",
+                "clase": "clase_2"
+            },
+            "f1_validacion": 0.17004678689404093
+        },
+        "watershed": {
+            "parametros": {
+                "kernel_size": 5,
+                "iteraciones": 4,
+                "umbral_distancia": 0.1
+            },
+            "f1_validacion": 0.10678015060858126
+        },
+        "crecimiento_regiones": {
+            "parametros": {
+                "canal": "lab_a",
+                "umbral_color": 170,
+                "area_minima": 10,
+                "tolerancia": 20
+            },
+            "f1_validacion": 0.3933504287593046
+        },
+        "mean_shift": {
+            "parametros": {
+                "canal": "gris",
+                "sp": 20,
+                "sr": 30,
+                "invertir": false
+            },
+            "f1_validacion": 0.13239019786555956
+        }
+    }
+}

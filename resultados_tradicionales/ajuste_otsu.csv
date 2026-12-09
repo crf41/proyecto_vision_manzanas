@@ -1,0 +1,9 @@
+﻿number,value,datetime_start,datetime_complete,duration,params_canal,params_invertir,system_attrs_fixed_params,state
+0,0.13436160979880857,2026-12-09 13:03:47.668843,2026-12-09 13:03:47.729287,0 days 00:00:00.060444,gris,False,"{'canal': 'gris', 'invertir': False}",COMPLETE
+1,0.023788363911912833,2026-12-09 13:03:47.729340,2026-12-09 13:03:47.790832,0 days 00:00:00.061492,gris,True,"{'canal': 'gris', 'invertir': True}",COMPLETE
+2,0.035163754039595305,2026-12-09 13:03:47.790906,2026-12-09 13:03:47.883365,0 days 00:00:00.092459,lab_a,False,"{'canal': 'lab_a', 'invertir': False}",COMPLETE
+3,0.11469715972209907,2026-12-09 13:03:47.883416,2026-12-09 13:03:47.974391,0 days 00:00:00.090975,lab_a,True,"{'canal': 'lab_a', 'invertir': True}",COMPLETE
+4,0.10271401450063304,2026-12-09 13:03:47.974467,2026-12-09 13:03:48.055792,0 days 00:00:00.081325,saturacion,False,"{'canal': 'saturacion', 'invertir': False}",COMPLETE
+5,0.010408194750148994,2026-12-09 13:03:48.055866,2026-12-09 13:03:48.140211,0 days 00:00:00.084345,saturacion,True,"{'canal': 'saturacion', 'invertir': True}",COMPLETE
+6,0.13878441239634445,2026-12-09 13:03:48.140284,2026-12-09 13:03:48.214546,0 days 00:00:00.074262,rojo,False,"{'canal': 'rojo', 'invertir': False}",COMPLETE
+7,0.020840569073006555,2026-12-09 13:03:48.214608,2026-12-09 13:03:48.291010,0 days 00:00:00.076402,rojo,True,"{'canal': 'rojo', 'invertir': True}",COMPLETE

@@ -1,0 +1,3 @@
+﻿number,value,datetime_start,datetime_complete,duration,params_canal,params_invertir,params_sp,params_sr,system_attrs_fixed_params,state
+0,0.13239019786555956,2026-12-09 13:04:26.939594,2026-12-09 13:08:10.758715,0 days 00:03:43.819121,gris,False,20,30,"{'canal': 'gris', 'sp': 20, 'sr': 30, 'invertir': False}",COMPLETE
+1,0.03303229092113536,2026-12-09 13:08:10.758805,2026-12-09 13:11:21.593682,0 days 00:03:10.834877,lab_a,False,20,40,,COMPLETE
