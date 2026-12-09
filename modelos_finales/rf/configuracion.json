@@ -3,7 +3,7 @@
     "parametros": {
         "max_depth": 16,
         "min_samples": 19,
-        "arboles": 100,
+        "arboles": 70,
         "umbral": 0.75
     },
     "nombres_entrenamiento": [
@@ -109,5 +109,5 @@
         "img_099"
     ],
     "preprocesamiento": "media_realce_color_formas",
-    "f1_validacion": 0.6551
+    "f1_validacion": 0.654
 }
